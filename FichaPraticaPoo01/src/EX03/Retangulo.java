@@ -30,7 +30,7 @@ public class Retangulo {
         return area;
     }
 
-    public int calcularPrimeiro(){
+    public int calcularPerimetro(){
         int perimetro = this.largura + this.largura + this.altura + this.altura;
         return perimetro;
     }

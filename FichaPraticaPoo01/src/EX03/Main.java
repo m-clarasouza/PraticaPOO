@@ -1,5 +1,5 @@
 package EX03;
-
+//onde tudo acontece
 public class Main {
     public static void main(String[] args) {
 
@@ -7,11 +7,11 @@ public class Main {
         Retangulo terreno = new Retangulo("Verde",100,22);
 
         System.out.println(r1.calcularArea());
-        System.out.println(r1.calcularPrimeiro());
+        System.out.println(r1.calcularPerimetro());
 
         System.out.println("*********************");
 
         System.out.println(terreno.calcularArea());
-        System.out.println(terreno.calcularPrimeiro());
+        System.out.println(terreno.calcularPerimetro());
     }
 }
